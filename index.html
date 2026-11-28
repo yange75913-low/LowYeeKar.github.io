@@ -714,8 +714,6 @@ footer strong{color:var(--lavender);}
         <div class="info-row"><span class="label">Contact</span><span class="value">nekkylow0705@1utar.my</span></div>
         <div class="info-row"><span class="label">Network</span><span class="value"><a href="https://github.com/yange75913-low" target="_blank" style="color:var(--lavender);text-decoration:none;border-bottom:1px solid rgba(230,230,250,0.3);">yange75913-low @ GitHub</a></span></div>
         <div class="info-row"><span class="label">Status</span><span class="value" style="color:#4eff91">◉ Open to Missions</span></div>
-        <div class="info-row"><span class="label">Born</span><span class="value">5 July 2005</span></div>
-        <div class="info-row"><span class="label">Existed</span><span class="value" id="life-inline">Calculating...</span></div>
         <div class="info-row"><span class="label">Lang</span><span class="value">EN | BM | 中文</span></div>
       </div>
     </div>
@@ -1078,7 +1076,6 @@ function updateExistence() {
   document.getElementById('life-months').textContent = months;
   document.getElementById('life-days').textContent = days;
   document.getElementById('life-total-days').textContent = totalDays.toLocaleString();
-  document.getElementById('life-inline').textContent = `${years}y ${months}m ${days}d`;
 }
 updateExistence();
 setInterval(updateExistence, 60000);
